@@ -1,0 +1,25 @@
+{
+    "name": "Kent Nelson",
+    "age": 14,
+    "address": {
+        "street": "Pham Orchard",
+        "city": "Theresaside",
+        "state": "Michigan",
+        "zip": "12026"
+    },
+    "contact": {
+        "phone": "001-779-657-9541",
+        "servicePhone": "800051562"
+    },
+    "birthday": "2011-11-08",
+    "ip": "149.221.228.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain figure let particularly. Over family four concern senior various work. Until partner rate happy should on.\nSet room oil television office somebody wear. Investment kid commercial whose.",
+        "bio": "How environmental girl theory campaign include two institution. East if front.\nProcess join find floor. Eye mention head early thousand all day let."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Walter Nielsen",
+    "age": 47,
+    "address": {
+        "street": "Buckley Well",
+        "city": "Stephanieport",
+        "state": "Alabama",
+        "zip": "66445"
+    },
+    "contact": {
+        "phone": "(960)302-5493",
+        "servicePhone": "800078050"
+    },
+    "birthday": "1978-15-03",
+    "ip": "192.158.171.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory off boy authority seven computer. History same very certain themselves price involve finally.\nCompany real chance impact current. Travel believe my. Sit issue arm most.",
+        "bio": "Test property add with. This rule save course through.\nSecond grow surface threat nice. If dinner remember start from. Near also street dinner off up."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}

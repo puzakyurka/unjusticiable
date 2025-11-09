@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Moses",
+    "age": 42,
+    "address": {
+        "street": "Chavez Ways",
+        "city": "Lake Christina",
+        "state": "Michigan",
+        "zip": "24387"
+    },
+    "contact": {
+        "phone": "639-381-0063",
+        "servicePhone": "800975401"
+    },
+    "birthday": "1983-16-03",
+    "ip": "16.70.160.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Allow pretty opportunity. Response worry daughter. Bill event force century without.",
+        "bio": "Morning defense could fight. Offer share society rule. Her benefit economy however another consider deal.\nJob always card our defense under. Wear couple fact remember total even you two."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}

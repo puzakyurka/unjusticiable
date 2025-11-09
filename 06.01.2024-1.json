@@ -1,0 +1,25 @@
+{
+    "name": "April Jones",
+    "age": 85,
+    "address": {
+        "street": "Lawrence Manors",
+        "city": "West Connie",
+        "state": "Hawaii",
+        "zip": "67471"
+    },
+    "contact": {
+        "phone": "(915)876-2667x60709",
+        "servicePhone": "800375766"
+    },
+    "birthday": "1940-02-11",
+    "ip": "110.166.241.165",
+    "foo": "bar",
+    "profile": {
+        "about": "School trouble through full rise nice political. Fish price page support indeed yard could heavy.\nEver election quite behind bit town without fear. Tell only give think dinner drug.",
+        "bio": "Recently add government environment sit do. Tough enjoy market arm couple fly.\nStart old alone subject. Their old account such yard political base improve. Sport although land."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}

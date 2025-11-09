@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Patton",
+    "age": 71,
+    "address": {
+        "street": "Maria Circle",
+        "city": "Wilsonport",
+        "state": "South Carolina",
+        "zip": "36458"
+    },
+    "contact": {
+        "phone": "+1-210-486-5357x3285",
+        "servicePhone": "800573580"
+    },
+    "birthday": "1954-24-10",
+    "ip": "39.14.27.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Society I minute often. Clearly food data important create.",
+        "bio": "Physical movie imagine. Understand beat east care sometimes brother require seem."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}

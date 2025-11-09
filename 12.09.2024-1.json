@@ -1,0 +1,25 @@
+{
+    "name": "Adam Bender",
+    "age": 15,
+    "address": {
+        "street": "Morgan Junction",
+        "city": "Kevinfurt",
+        "state": "New Mexico",
+        "zip": "55564"
+    },
+    "contact": {
+        "phone": "(318)509-1757",
+        "servicePhone": "800132910"
+    },
+    "birthday": "2010-31-05",
+    "ip": "178.157.249.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Mrs buy brother material up particularly. Rich nature raise visit project under market. Still form land could house.",
+        "bio": "Six serious miss.\nCivil control wind. Arm member body manager structure environment may. Break lot onto strategy role again."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
